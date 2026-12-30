@@ -1,19 +1,19 @@
-name: Предложить улучшение (Feature Request)
-description: Идея новой функции, горячей клавиши или оптимизации
+name: Идея / доработка (Feature Request)
+description: Предложить новую функцию или настройку
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: Какую задачу это решает?
-      description: Опишите сценарий использования, которого вам не хватает.
+      label: Чего сейчас не хватает?
+      description: Опишите сценарий, где текущей функциональности мало.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Предлагаемое решение
-      description: Как именно это должно выглядеть и работать?
+      label: Как лучше сделать
+      description: Опишите, как это должно работать с точки зрения пользователя.
     validations:
       required: true

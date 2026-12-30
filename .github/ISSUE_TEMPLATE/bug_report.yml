@@ -1,38 +1,38 @@
-name: Сообщить об ошибке (Bug Report)
-description: Отчёт о баге, проблеме со звуком, авторизацией или повышенном расходе ресурсов
+name: Ошибка (Bug Report)
+description: Сообщить о баге со звуком, входом или расходом памяти
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        > **Важно:** никогда не прикладывайте к отчёту файлы `Cookies`, токены авторизации или содержимое папки `webview2`!
+        Не прикладывайте к тикету файлы `Cookies`, токены авторизации и содержимое папки `webview2`.
   - type: textarea
     id: description
     attributes:
-      label: Что произошло?
-      description: Кратко и понятно опишите проблему.
+      label: В чём проблема?
+      description: Коротко опишите, что именно сломалось или работает не так.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Шаги для воспроизведения
+      label: Как воспроизвести
       placeholder: |
-        1. Запустить Zvuk Desktop
-        2. Включить «Силу Звука»
-        3. Свернуть окно в трей...
+        1. Запустить клиент
+        2. Включить волну
+        3. Закрыть окно в трей...
     validations:
       required: true
   - type: input
     id: environment
     attributes:
-      label: Версия Windows и WebView2
-      placeholder: "Windows 11 24H2, монитор 165 Гц, Zvuk Desktop v0.2.0"
+      label: Система и версия
+      placeholder: "Windows 11 24H2, экран 165 Гц, Zvuk Desktop 0.2.0"
     validations:
       required: true
   - type: textarea
     id: metrics
     attributes:
-      label: Потребление ОЗУ / нагрузка на процессор (если актуально)
-      placeholder: "Например: 95 МБ ОЗУ в Диспетчере задач, 0.1% нагрузки"
+      label: Замеры ОЗУ / CPU (если баг про ресурсы)
+      placeholder: "Например: сколько МБ показывает Диспетчер задач в открытом окне или в трее"
