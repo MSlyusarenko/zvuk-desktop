@@ -1,0 +1,38 @@
+name: Сообщить об ошибке (Bug Report)
+description: Отчёт о баге, проблеме со звуком, авторизацией или повышенном расходе ресурсов
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Важно:** никогда не прикладывайте к отчёту файлы `Cookies`, токены авторизации или содержимое папки `webview2`!
+  - type: textarea
+    id: description
+    attributes:
+      label: Что произошло?
+      description: Кратко и понятно опишите проблему.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги для воспроизведения
+      placeholder: |
+        1. Запустить Zvuk Desktop
+        2. Включить «Силу Звука»
+        3. Свернуть окно в трей...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Версия Windows и WebView2
+      placeholder: "Windows 11 24H2, монитор 165 Гц, Zvuk Desktop v0.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Потребление ОЗУ / нагрузка на процессор (если актуально)
+      placeholder: "Например: 95 МБ ОЗУ в Диспетчере задач, 0.1% нагрузки"
